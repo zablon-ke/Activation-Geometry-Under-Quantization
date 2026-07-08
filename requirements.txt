@@ -1,0 +1,13 @@
+# Core (used by the default offline ToyBackend + all metrics/analysis)
+torch>=2.2
+numpy>=1.24
+scipy>=1.11
+pytest>=7.4
+
+# Optional: only needed for src/models/model_provider.HFBackend
+# (real Llama 3.1 8B + GGUF/AWQ/GPTQ comparison, requires GPU + model weights)
+# transformers>=4.43
+# llama-cpp-python>=0.2.79   # GGUF loading
+# autoawq>=0.2.5             # AWQ loading
+# auto-gptq>=0.7.1           # GPTQ loading
+# optimum>=1.20
